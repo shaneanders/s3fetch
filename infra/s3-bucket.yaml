@@ -17,7 +17,7 @@ Resources:
               StringEquals:
                 token.actions.githubusercontent.com:aud: sts.amazonaws.com
               StringLike:
-                token.actions.githubusercontent.com:sub: repo:rxvt/s3fetch:*
+                token.actions.githubusercontent.com:sub: repo:shaneanders/s3fetch:*
       Policies:
         - PolicyName: S3FetchTestBucketAccess
           PolicyDocument:

@@ -24,10 +24,10 @@
 
 Simple & fast multi-threaded S3 download tool.
 
-Source: [https://github.com/rxvt/s3fetch](https://github.com/rxvt/s3fetch)
+Source: [https://github.com/shaneanders/s3fetch](https://github.com/shaneanders/s3fetch)
 
-![Build and Publish](https://github.com/rxvt/s3fetch/actions/workflows/build-and-publish.yml/badge.svg?branch=main)
-![Test](https://github.com/rxvt/s3fetch/actions/workflows/test.yml/badge.svg?branch=main)
+![Build and Publish](https://github.com/shaneanders/s3fetch/actions/workflows/build-and-publish.yml/badge.svg?branch=main)
+![Test](https://github.com/shaneanders/s3fetch/actions/workflows/test.yml/badge.svg?branch=main)
 [![PyPI version](https://img.shields.io/pypi/v/s3fetch)](https://pypi.org/project/s3fetch/)
 
 ## Demo
@@ -77,7 +77,7 @@ For development work on S3Fetch:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/rxvt/s3fetch.git
+   git clone https://github.com/shaneanders/s3fetch.git
    cd s3fetch
    ```
 

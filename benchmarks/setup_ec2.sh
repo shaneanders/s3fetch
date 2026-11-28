@@ -97,7 +97,7 @@ rclone config create s3bench s3 provider AWS region us-east-1 env_auth true > /d
 echo "rclone remote: OK"
 
 # Clone the s3fetch repo
-git clone --quiet https://github.com/rxvt/s3fetch.git ~/s3fetch
+git clone --quiet https://github.com/shaneanders/s3fetch.git ~/s3fetch
 echo "s3fetch repo: OK"
 
 echo ""

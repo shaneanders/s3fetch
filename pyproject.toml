@@ -54,9 +54,9 @@ extra-dependencies = [
 python = ["3.14", "3.13", "3.12", "3.11", "3.10"]
 
 [project.urls]
-Source = "https://github.com/rxvt/s3fetch"
-Issues = "https://github.com/rxvt/s3fetch/issues"
-Documentation = "https://github.com/rxvt/s3fetch#readme"
+Source = "https://github.com/shaneanders/s3fetch"
+Issues = "https://github.com/shaneanders/s3fetch/issues"
+Documentation = "https://github.com/shaneanders/s3fetch#readme"
 
 [tool.hatch.version]
 path = "src/s3fetch/__init__.py"
